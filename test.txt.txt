@@ -1,4 +1,5 @@
 I am Master
 login
 payment
+google pay
 
